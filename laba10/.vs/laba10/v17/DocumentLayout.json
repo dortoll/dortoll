@@ -1,0 +1,349 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form1.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\BubbleSort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\arrayhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\arrayhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\sortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\sortstrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\sorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\sorter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\quicksort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\filehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\bubblesort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|c:\\users\\igadget\\onedrive\\\u0440\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A98D1454-D3E0-436E-90BC-67A57AE694F9}|laba10\\laba10.csproj|solutionrelative:laba10\\form2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\FileHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\ISortStrategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\QuickSort.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.cs",
+              "RelativeDocumentMoniker": "laba10\\Form1.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.cs",
+              "RelativeToolTip": "laba10\\Form1.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAqwAsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:17:33.787Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BubbleSort.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\BubbleSort.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\BubbleSort.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\BubbleSort.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\BubbleSort.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:55:51.353Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{f4fc5ff1-28ef-4b04-ad02-6b298310ccc7}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f53-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.resx",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.resx",
+              "RelativeDocumentMoniker": "laba10\\Form1.resx",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.resx",
+              "RelativeToolTip": "laba10\\Form1.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-02-04T12:43:15.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.cs",
+              "RelativeDocumentMoniker": "laba10\\Form2.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "laba10\\Form2.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T10:44:58.94Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Program.cs",
+              "RelativeDocumentMoniker": "laba10\\Program.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Program.cs",
+              "RelativeToolTip": "laba10\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:10:35.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QuickSort.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\QuickSort.cs",
+              "RelativeDocumentMoniker": "laba10\\QuickSort.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\QuickSort.cs",
+              "RelativeToolTip": "laba10\\QuickSort.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAiwFgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T06:25:59.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Sorter.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Sorter.cs",
+              "RelativeDocumentMoniker": "laba10\\Sorter.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Sorter.cs",
+              "RelativeToolTip": "laba10\\Sorter.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAADwv1oAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T10:53:44.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SortStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\SortStrategy.cs",
+              "RelativeDocumentMoniker": "laba10\\SortStrategy.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\SortStrategy.cs",
+              "RelativeToolTip": "laba10\\SortStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T08:46:15.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ArrayHelper.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\ArrayHelper.cs",
+              "RelativeDocumentMoniker": "laba10\\ArrayHelper.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\ArrayHelper.cs",
+              "RelativeToolTip": "laba10\\ArrayHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T08:49:53.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.cs",
+              "RelativeDocumentMoniker": "laba10\\Form1.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\laba10\\laba10\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "..\\..\\..\\..\\user\\Desktop\\\u0423\u0447\u0435\u0431\u0430\\\u043E\u0430\u0438\u043F\\laba10\\laba10\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T18:43:38.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\FileHelper.cs",
+              "RelativeDocumentMoniker": "laba10\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\FileHelper.cs",
+              "RelativeToolTip": "laba10\\FileHelper.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAUwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T06:25:43.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BubbleSort.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\BubbleSort.cs",
+              "RelativeDocumentMoniker": "laba10\\BubbleSort.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\BubbleSort.cs",
+              "RelativeToolTip": "laba10\\BubbleSort.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-22T06:25:32.69Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "laba10\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form1.Designer.cs",
+              "RelativeToolTip": "laba10\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:09:46.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Form2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.Designer.cs",
+              "RelativeDocumentMoniker": "laba10\\Form2.Designer.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.Designer.cs",
+              "RelativeToolTip": "laba10\\Form2.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T10:58:07.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.cs",
+              "RelativeDocumentMoniker": "laba10\\Form2.cs",
+              "ToolTip": "C:\\Users\\igadget\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\laba10\\laba10\\Form2.cs",
+              "RelativeToolTip": "laba10\\Form2.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAIwBsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-23T10:51:22.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FileHelper.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\FileHelper.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\FileHelper.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\FileHelper.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\FileHelper.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:56:35.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISortStrategy.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\ISortStrategy.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\ISortStrategy.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\ISortStrategy.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\ISortStrategy.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:55:38.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "QuickSort.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\QuickSort.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\QuickSort.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\laba10\\laba10\\Sorting\\QuickSort.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\user\\Desktop\\laba10\\laba10\\Sorting\\QuickSort.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwFcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T17:56:07.362Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 300,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

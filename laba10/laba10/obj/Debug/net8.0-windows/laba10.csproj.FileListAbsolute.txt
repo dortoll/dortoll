@@ -1,0 +1,67 @@
+C:\Users\user\source\repos\laba10\laba10\bin\Debug\net8.0-windows\laba10.exe
+C:\Users\user\source\repos\laba10\laba10\bin\Debug\net8.0-windows\laba10.deps.json
+C:\Users\user\source\repos\laba10\laba10\bin\Debug\net8.0-windows\laba10.runtimeconfig.json
+C:\Users\user\source\repos\laba10\laba10\bin\Debug\net8.0-windows\laba10.dll
+C:\Users\user\source\repos\laba10\laba10\bin\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form1.resources
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.GenerateResource.cache
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfoInputs.cache
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfo.cs
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.dll
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\refint\laba10.dll
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\laba10.genruntimeconfig.cache
+C:\Users\user\source\repos\laba10\laba10\obj\Debug\net8.0-windows\ref\laba10.dll
+C:\Users\user\Desktop\laba10\laba10\bin\Debug\net8.0-windows\laba10.exe
+C:\Users\user\Desktop\laba10\laba10\bin\Debug\net8.0-windows\laba10.deps.json
+C:\Users\user\Desktop\laba10\laba10\bin\Debug\net8.0-windows\laba10.runtimeconfig.json
+C:\Users\user\Desktop\laba10\laba10\bin\Debug\net8.0-windows\laba10.dll
+C:\Users\user\Desktop\laba10\laba10\bin\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form1.resources
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.GenerateResource.cache
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfo.cs
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.dll
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\refint\laba10.dll
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.genruntimeconfig.cache
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\ref\laba10.dll
+C:\Users\user\Desktop\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form2.resources
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\bin\Debug\net8.0-windows\laba10.exe
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\bin\Debug\net8.0-windows\laba10.deps.json
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\bin\Debug\net8.0-windows\laba10.runtimeconfig.json
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\bin\Debug\net8.0-windows\laba10.dll
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\bin\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form1.resources
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form2.resources
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfo.cs
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.dll
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\refint\laba10.dll
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.pdb
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\laba10.genruntimeconfig.cache
+C:\Users\user\Desktop\Учеба\оаип\laba10\laba10\obj\Debug\net8.0-windows\ref\laba10.dll
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\bin\Debug\net8.0-windows\laba10.exe
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\bin\Debug\net8.0-windows\laba10.deps.json
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\bin\Debug\net8.0-windows\laba10.runtimeconfig.json
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\bin\Debug\net8.0-windows\laba10.dll
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\bin\Debug\net8.0-windows\laba10.pdb
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form1.resources
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.Form2.resources
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.GenerateResource.cache
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfoInputs.cache
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.AssemblyInfo.cs
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.csproj.CoreCompileInputs.cache
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.dll
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\refint\laba10.dll
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.pdb
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\laba10.genruntimeconfig.cache
+C:\Users\igadget\OneDrive\Рабочий стол\laba10\laba10\obj\Debug\net8.0-windows\ref\laba10.dll
